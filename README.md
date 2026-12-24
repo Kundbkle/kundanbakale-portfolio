@@ -15,3 +15,5 @@ Emerald personal-brand redesign inspired by supplied mockup. Original user-suppl
 Cream, black and electric-lime editorial redesign. Personal photos removed from public page markup and new tree. Resume page adapted from supplied updated resume with print-to-PDF support, no private phone or financial figures. BMW S1000RR inspired SVG is an illustration, not an official photo. Existing detailed reports and workspace retained.
 
 Replaced the BMW illustration on Home and About with the supplied motorcycle photograph, resized to a web-optimized 400px WebP, preserving its aspect ratio.
+
+Recruiter-first refinement: consolidated CSS, about-page experience, three scrolling tool groups (11 documented tools), featured campaign results and accessible animations. Legacy experience page links to About. Workspace retained at /workspace but removed from recruiter-facing footer. BMW photo displayed no larger than its native optimized width. All historical reports and nonfinancial metrics retained.
