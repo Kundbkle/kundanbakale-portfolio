@@ -23,3 +23,5 @@ Polished black/cream theme: restrained lime KPI emphasis, floating laptop showin
 Editorial review: corrected Sahyadri Motors spelling against the official dealership and Mahindra directory, removed em dashes across all HTML pages, improved page descriptions and tightened recruiter-facing copy. Design, reporting figures, dates, charts and animation code retained.
 
 Layout audit: shared responsive layout overrides, earlier mobile navigation breakpoint, aligned campaign cards and metric grids, improved chart legends and table wrapping, bounded floating laptop and image sizing, fixed resume anchor, progressive enhancement and stable single-line tool motion. Original campaign figures, content and Vercel settings preserved.
+
+Portfolio Studio is available at /Studio. The old /workspace route redirects there. Drafts remain in the same browser-local storage. No authentication, remote database or live publishing is configured. Studio is not linked in public navigation; noindex is not an access-control mechanism.

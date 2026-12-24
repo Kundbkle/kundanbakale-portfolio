@@ -5,5 +5,23 @@
   "installCommand": "",
   "outputDirectory": ".",
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/workspace",
+      "destination": "/Studio",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/Studio",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ]
 }
