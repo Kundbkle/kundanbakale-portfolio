@@ -163,3 +163,9 @@ h1,h2,h3,h4{overflow-wrap:break-word}p,li,td,th,.small,.note,.chartcaption{overf
  .cv-sheet .panel{break-inside:avoid;box-shadow:none}
  .motion-pending.is-seen{animation:none!important}.reveal-ready{opacity:1!important;transform:none!important}
 }
+
+/* Align card content independently from call-to-action placement. */
+.featured-case>h3,.featured-case>.case-title{min-height:2.3em}
+.featured-case .metrics{margin-top:0}
+@media(max-width:900px){.featured-case>h3,.featured-case>.case-title{min-height:0}}
+@media(max-width:1080px){html:not(.js-nav) .navlinks{display:flex;position:static;flex-direction:row;align-items:center;max-height:none}html:not(.js-nav) .menu{display:none}}
