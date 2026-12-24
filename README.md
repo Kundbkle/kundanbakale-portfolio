@@ -19,3 +19,5 @@ Replaced the BMW illustration on Home and About with the supplied motorcycle pho
 Recruiter-first refinement: consolidated CSS, about-page experience, three scrolling tool groups (11 documented tools), featured campaign results and accessible animations. Legacy experience page links to About. Workspace retained at /workspace but removed from recruiter-facing footer. BMW photo displayed no larger than its native optimized width. All historical reports and nonfinancial metrics retained.
 
 Polished black/cream theme: restrained lime KPI emphasis, floating laptop showing reported lead counts, one equal-speed tool marquee with no visible pause control (focus/keyboard/touch manual browse), reduced-motion and offscreen motion support. Existing project pages and data preserved.
+
+Editorial review: corrected Sahyadri Motors spelling against the official dealership and Mahindra directory, removed em dashes across all HTML pages, improved page descriptions and tightened recruiter-facing copy. Design, reporting figures, dates, charts and animation code retained.
