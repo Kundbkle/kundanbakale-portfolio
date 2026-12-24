@@ -21,3 +21,5 @@ Recruiter-first refinement: consolidated CSS, about-page experience, three scrol
 Polished black/cream theme: restrained lime KPI emphasis, floating laptop showing reported lead counts, one equal-speed tool marquee with no visible pause control (focus/keyboard/touch manual browse), reduced-motion and offscreen motion support. Existing project pages and data preserved.
 
 Editorial review: corrected Sahyadri Motors spelling against the official dealership and Mahindra directory, removed em dashes across all HTML pages, improved page descriptions and tightened recruiter-facing copy. Design, reporting figures, dates, charts and animation code retained.
+
+Layout audit: shared responsive layout overrides, earlier mobile navigation breakpoint, aligned campaign cards and metric grids, improved chart legends and table wrapping, bounded floating laptop and image sizing, fixed resume anchor, progressive enhancement and stable single-line tool motion. Original campaign figures, content and Vercel settings preserved.
