@@ -13,3 +13,5 @@ Console-style visual redesign based on the supplied ZIP/reference. Preserves det
 Emerald personal-brand redesign inspired by supplied mockup. Original user-supplied riding photograph cropped and optimized for web use. Only previously verified campaign metrics are used; no illustrative ad-spend or ROI claims. Existing campaign reports, workspace, and Vercel configuration retained.
 
 Cream, black and electric-lime editorial redesign. Personal photos removed from public page markup and new tree. Resume page adapted from supplied updated resume with print-to-PDF support, no private phone or financial figures. BMW S1000RR inspired SVG is an illustration, not an official photo. Existing detailed reports and workspace retained.
+
+Replaced the BMW illustration on Home and About with the supplied motorcycle photograph, resized to a web-optimized 400px WebP, preserving its aspect ratio.
