@@ -9,3 +9,5 @@ Experience and public projects updated with supplied career details and public L
 Google Ads case study added from November 2026 campaign export. Only nonfinancial campaign metrics are published; account totals are not double counted. CTR and conversion-rate donut charts visualize reported rates and arithmetic complements.
 
 Console-style visual redesign based on the supplied ZIP/reference. Preserves detailed case studies, charts, professional timeline, workspace and static Vercel settings. Unsupported average visibility statistic from redesign draft excluded. Violet accents and neon-green metrics.
+
+Emerald personal-brand redesign inspired by supplied mockup. Original user-supplied riding photograph cropped and optimized for web use. Only previously verified campaign metrics are used; no illustrative ad-spend or ROI claims. Existing campaign reports, workspace, and Vercel configuration retained.
