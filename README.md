@@ -17,3 +17,5 @@ Cream, black and electric-lime editorial redesign. Personal photos removed from 
 Replaced the BMW illustration on Home and About with the supplied motorcycle photograph, resized to a web-optimized 400px WebP, preserving its aspect ratio.
 
 Recruiter-first refinement: consolidated CSS, about-page experience, three scrolling tool groups (11 documented tools), featured campaign results and accessible animations. Legacy experience page links to About. Workspace retained at /workspace but removed from recruiter-facing footer. BMW photo displayed no larger than its native optimized width. All historical reports and nonfinancial metrics retained.
+
+Polished black/cream theme: restrained lime KPI emphasis, floating laptop showing reported lead counts, one equal-speed tool marquee with no visible pause control (focus/keyboard/touch manual browse), reduced-motion and offscreen motion support. Existing project pages and data preserved.
